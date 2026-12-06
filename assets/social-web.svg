@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" role="img" aria-label="morsetechnologies.es">
+  <title>morsetechnologies.es</title>
+  <style>
+      .ink { fill: #2b2420; }
+      .lab { fill: #5c5347; }
+      .line { stroke: #2b2420; }
+      @media (prefers-color-scheme: dark) {
+        .ink { fill: #f4ede0; }
+        .lab { fill: #a89b88; }
+        .line { stroke: #f4ede0; }
+      }
+  </style>
+  <g class="line" fill="none" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9.2"/><ellipse cx="12" cy="12" rx="4" ry="9.2"/><path d="M2.8 12h18.4M4.2 7.2h15.6M4.2 16.8h15.6"/></g>
+</svg>

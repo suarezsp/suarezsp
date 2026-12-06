@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" role="img" aria-label="Email">
+  <title>Email</title>
+  <style>
+      .ink { fill: #2b2420; }
+      .lab { fill: #5c5347; }
+      .line { stroke: #2b2420; }
+      @media (prefers-color-scheme: dark) {
+        .ink { fill: #f4ede0; }
+        .lab { fill: #a89b88; }
+        .line { stroke: #f4ede0; }
+      }
+  </style>
+  <g class="line" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.2"/><path d="M3 7l9 6.5L21 7"/></g>
+</svg>

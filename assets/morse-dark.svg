@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="241" height="20" viewBox="0 0 241 20" role="img" aria-label="MORSE, written in Morse code">
+  <title>MORSE, written in Morse code</title>
+  <defs>
+    <style>
+      .tail { fill: #d9884a; }
+      @media (prefers-reduced-motion: no-preference) {
+        .tail { animation: blink 1.2s step-end infinite; }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+    </style>
+  </defs>
+  <rect x="2.0" y="7.6" width="16" height="4.8" rx="2.4" fill="#d9884a"/><rect x="23.5" y="7.6" width="16" height="4.8" rx="2.4" fill="#d9884a"/><rect x="54.0" y="7.6" width="16" height="4.8" rx="2.4" fill="#d9884a"/><rect x="75.5" y="7.6" width="16" height="4.8" rx="2.4" fill="#d9884a"/><rect x="97.0" y="7.6" width="16" height="4.8" rx="2.4" fill="#d9884a"/><circle cx="129.9" cy="10" r="2.4" fill="#d9884a"/><rect x="138.0" y="7.6" width="16" height="4.8" rx="2.4" fill="#d9884a"/><circle cx="161.9" cy="10" r="2.4" fill="#d9884a"/><circle cx="181.4" cy="10" r="2.4" fill="#d9884a"/><circle cx="191.9" cy="10" r="2.4" fill="#d9884a"/><circle cx="202.4" cy="10" r="2.4" fill="#d9884a"/><circle class="tail" cx="221.9" cy="10" r="2.4" fill="#d9884a"/>
+</svg>
